@@ -1,0 +1,29 @@
+{
+  "topic": "Contract Testing",
+  "slug": "contract-testing",
+  "created": "2026-03-16",
+  "ease_factor": 2.5,
+  "interval_days": 1,
+  "repetition": 1,
+  "next_review": "2026-03-17",
+  "sessions": [
+    {
+      "date": "2026-03-16",
+      "quality": 4,
+      "strengths": [
+        "Consumer-driven flow: consumer tests generate contracts, provider verifies",
+        "Why contract testing matters: fast feedback, no real env, catches breaking changes"
+      ],
+      "gaps_filled": [
+        "Contracts capture request/response shapes, status codes, provider state — not just argument types",
+        "Breaking changes cause provider CI to fail and block deployment",
+        "Pact Broker as central hub for sharing contracts"
+      ],
+      "still_to_explore": [
+        "Provider states in depth — setting up test data for verification",
+        "Can-I-Deploy check — broker-based release safety verification"
+      ],
+      "summary": "Solid grasp of consumer-driven contract testing flow, mechanics of breaking change detection, and Pact Broker sharing. Minor gaps on advanced tooling."
+    }
+  ]
+}
